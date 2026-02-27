@@ -1,0 +1,31 @@
+{
+  "name": "crypto-pay-utils",
+  "version": "1.0.0",
+  "description": "Utility functions for crypto payment integration - address validation, amount formatting, QR code generation, and payment status tracking for Bitcoin, Ethereum, and other cryptocurrencies",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "crypto",
+    "payment",
+    "gateway",
+    "bitcoin",
+    "ethereum",
+    "cryptocurrency",
+    "payment-gateway",
+    "crypto-payments",
+    "btc",
+    "eth",
+    "usdt",
+    "web3"
+  ],
+  "author": "CryptoPayHub <payeezoo@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://cryptopayhub.net",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GptsApp/crypto-pay-utils"
+  },
+  "bugs": {
+    "url": "https://github.com/GptsApp/crypto-pay-utils/issues"
+  }
+}
